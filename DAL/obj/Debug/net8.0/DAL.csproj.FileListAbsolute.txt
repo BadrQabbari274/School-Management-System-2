@@ -1,0 +1,14 @@
+E:\bqa\School Management System\DAL\bin\Debug\net8.0\DAL.deps.json
+E:\bqa\School Management System\DAL\bin\Debug\net8.0\DAL.runtimeconfig.json
+E:\bqa\School Management System\DAL\bin\Debug\net8.0\DAL.dll
+E:\bqa\School Management System\DAL\bin\Debug\net8.0\DAL.pdb
+E:\bqa\School Management System\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+E:\bqa\School Management System\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+E:\bqa\School Management System\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+E:\bqa\School Management System\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+E:\bqa\School Management System\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+E:\bqa\School Management System\DAL\obj\Debug\net8.0\DAL.dll
+E:\bqa\School Management System\DAL\obj\Debug\net8.0\refint\DAL.dll
+E:\bqa\School Management System\DAL\obj\Debug\net8.0\DAL.pdb
+E:\bqa\School Management System\DAL\obj\Debug\net8.0\DAL.genruntimeconfig.cache
+E:\bqa\School Management System\DAL\obj\Debug\net8.0\ref\DAL.dll

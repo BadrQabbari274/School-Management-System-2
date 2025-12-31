@@ -1,0 +1,445 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\bqa\\School Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|e:\\bqa\\school management system\\bl\\manager\\iteacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|solutionrelative:bl\\manager\\iteacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|e:\\bqa\\school management system\\bl\\manager\\teacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|solutionrelative:bl\\manager\\teacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|e:\\bqa\\school management system\\bl\\manager\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|solutionrelative:bl\\manager\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|e:\\bqa\\school management system\\bl\\manager\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|solutionrelative:bl\\manager\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|e:\\bqa\\school management system\\bl\\manager\\isubjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|solutionrelative:bl\\manager\\isubjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|e:\\bqa\\school management system\\bl\\manager\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|solutionrelative:bl\\manager\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|e:\\bqa\\school management system\\bl\\dto\\subjectdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|solutionrelative:bl\\dto\\subjectdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\repo\\iteacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\repo\\iteacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|e:\\bqa\\school management system\\bl\\dto\\studentdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|solutionrelative:bl\\dto\\studentdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|e:\\bqa\\school management system\\bl\\dto\\teacherdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3874E57E-03ED-4F0F-8B8D-D41B41C4DB7C}|BL\\BL.csproj|solutionrelative:bl\\dto\\teacherdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\repo\\isubjectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\repo\\isubjectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\repo\\subjectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\repo\\subjectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\repo\\teacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\repo\\teacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\repo\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\repo\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\repo\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\repo\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\data\\appsmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\data\\appsmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\migrations\\20251210071113_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\20251210071113_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA613CC2-7CBB-4E20-8A5E-9CD5D5F17B7B}|School Management System\\School Management System.csproj|e:\\bqa\\school management system\\school management system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA613CC2-7CBB-4E20-8A5E-9CD5D5F17B7B}|School Management System\\School Management System.csproj|solutionrelative:school management system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA613CC2-7CBB-4E20-8A5E-9CD5D5F17B7B}|School Management System\\School Management System.csproj|e:\\bqa\\school management system\\school management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA613CC2-7CBB-4E20-8A5E-9CD5D5F17B7B}|School Management System\\School Management System.csproj|solutionrelative:school management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA613CC2-7CBB-4E20-8A5E-9CD5D5F17B7B}|School Management System\\School Management System.csproj|e:\\bqa\\school management system\\school management system\\school management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FA613CC2-7CBB-4E20-8A5E-9CD5D5F17B7B}|School Management System\\School Management System.csproj|solutionrelative:school management system\\school management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|e:\\bqa\\school management system\\dal\\models\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EE56B8-C5DC-4605-9444-945701B597F8}|DAL\\DAL.csproj|solutionrelative:dal\\models\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\bqa\\School Management System\\DAL\\Migrations\\20251210062240_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DAL\\Migrations\\20251210062240_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TeacherService.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\BL\\Manager\\TeacherService.cs",
+              "RelativeDocumentMoniker": "BL\\Manager\\TeacherService.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\BL\\Manager\\TeacherService.cs*",
+              "RelativeToolTip": "BL\\Manager\\TeacherService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:46:46.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SubjectService.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\BL\\Manager\\SubjectService.cs",
+              "RelativeDocumentMoniker": "BL\\Manager\\SubjectService.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\BL\\Manager\\SubjectService.cs*",
+              "RelativeToolTip": "BL\\Manager\\SubjectService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:46:39.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\BL\\Manager\\StudentService.cs",
+              "RelativeDocumentMoniker": "BL\\Manager\\StudentService.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\BL\\Manager\\StudentService.cs*",
+              "RelativeToolTip": "BL\\Manager\\StudentService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:46:26.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISubjectService.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\BL\\Manager\\ISubjectService.cs",
+              "RelativeDocumentMoniker": "BL\\Manager\\ISubjectService.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\BL\\Manager\\ISubjectService.cs*",
+              "RelativeToolTip": "BL\\Manager\\ISubjectService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:38:03.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ITeacherService.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\BL\\Manager\\ITeacherService.cs",
+              "RelativeDocumentMoniker": "BL\\Manager\\ITeacherService.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\BL\\Manager\\ITeacherService.cs*",
+              "RelativeToolTip": "BL\\Manager\\ITeacherService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:37:44.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\BL\\Manager\\IStudentService.cs",
+              "RelativeDocumentMoniker": "BL\\Manager\\IStudentService.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\BL\\Manager\\IStudentService.cs*",
+              "RelativeToolTip": "BL\\Manager\\IStudentService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:36:59.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITeacherRepo.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Repo\\ITeacherRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repo\\ITeacherRepo.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Repo\\ITeacherRepo.cs",
+              "RelativeToolTip": "DAL\\Repo\\ITeacherRepo.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:39:32.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SubjectDTOs.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\BL\\Dto\\SubjectDTOs.cs",
+              "RelativeDocumentMoniker": "BL\\Dto\\SubjectDTOs.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\BL\\Dto\\SubjectDTOs.cs*",
+              "RelativeToolTip": "BL\\Dto\\SubjectDTOs.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:39:57.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Subject.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Models\\Subject.cs",
+              "RelativeToolTip": "DAL\\Models\\Subject.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:49:06.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentDTOs.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\BL\\Dto\\StudentDTOs.cs",
+              "RelativeDocumentMoniker": "BL\\Dto\\StudentDTOs.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\BL\\Dto\\StudentDTOs.cs*",
+              "RelativeToolTip": "BL\\Dto\\StudentDTOs.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:39:24.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TeacherDTOs.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\BL\\Dto\\TeacherDTOs.cs",
+              "RelativeDocumentMoniker": "BL\\Dto\\TeacherDTOs.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\BL\\Dto\\TeacherDTOs.cs*",
+              "RelativeToolTip": "BL\\Dto\\TeacherDTOs.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:40:10.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SubjectRepo.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Repo\\SubjectRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repo\\SubjectRepo.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Repo\\SubjectRepo.cs*",
+              "RelativeToolTip": "DAL\\Repo\\SubjectRepo.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:50:28.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ISubjectRepo.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Repo\\ISubjectRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repo\\ISubjectRepo.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Repo\\ISubjectRepo.cs",
+              "RelativeToolTip": "DAL\\Repo\\ISubjectRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:39:48.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TeacherRepo.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Repo\\TeacherRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repo\\TeacherRepo.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Repo\\TeacherRepo.cs*",
+              "RelativeToolTip": "DAL\\Repo\\TeacherRepo.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:50:36.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IStudentRepo.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Repo\\IStudentRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repo\\IStudentRepo.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Repo\\IStudentRepo.cs*",
+              "RelativeToolTip": "DAL\\Repo\\IStudentRepo.cs*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:39:12.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StudentRepo.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Repo\\StudentRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repo\\StudentRepo.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Repo\\StudentRepo.cs*",
+              "RelativeToolTip": "DAL\\Repo\\StudentRepo.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAxwDIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:50:19.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Student.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Models\\Student.cs",
+              "RelativeToolTip": "DAL\\Models\\Student.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvx4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:49:39.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Teacher.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Models\\Teacher.cs",
+              "RelativeToolTip": "DAL\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwB8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:49:20.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppSMSDbContext.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Data\\AppSMSDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\Data\\AppSMSDbContext.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Data\\AppSMSDbContext.cs",
+              "RelativeToolTip": "DAL\\Data\\AppSMSDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:45:44.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251210071113_m1.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Migrations\\20251210071113_m1.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\20251210071113_m1.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Migrations\\20251210071113_m1.cs",
+              "RelativeToolTip": "DAL\\Migrations\\20251210071113_m1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:11:14.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\School Management System\\appsettings.json",
+              "RelativeDocumentMoniker": "School Management System\\appsettings.json",
+              "ToolTip": "E:\\bqa\\School Management System\\School Management System\\appsettings.json",
+              "RelativeToolTip": "School Management System\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-10T06:14:50.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\School Management System\\Program.cs",
+              "RelativeDocumentMoniker": "School Management System\\Program.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\School Management System\\Program.cs",
+              "RelativeToolTip": "School Management System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:16:29.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "School Management System",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\School Management System\\School Management System.csproj",
+              "RelativeDocumentMoniker": "School Management System\\School Management System.csproj",
+              "ToolTip": "E:\\bqa\\School Management System\\School Management System\\School Management System.csproj",
+              "RelativeToolTip": "School Management System\\School Management System.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-10T06:59:24.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Models\\Laptop.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Laptop.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Models\\Laptop.cs",
+              "RelativeToolTip": "DAL\\Models\\Laptop.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:48:49.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20251210062240_m1.cs",
+              "DocumentMoniker": "E:\\bqa\\School Management System\\DAL\\Migrations\\20251210062240_m1.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\20251210062240_m1.cs",
+              "ToolTip": "E:\\bqa\\School Management System\\DAL\\Migrations\\20251210062240_m1.cs",
+              "RelativeToolTip": "DAL\\Migrations\\20251210062240_m1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:22:40.371Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
